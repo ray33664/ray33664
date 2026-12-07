@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋 I’m a third-year Computer Science student specializing in Cybersecurity.<br>I’m passionate about network security, ethical hacking, and defensive security.<br>I work with Linux (Kali/Ubuntu), Postfix mail servers, and security tools like<br>Nmap, Wireshark, Burp Suite, and basic Snort.<br><br>I enjoy building hands-on labs, analyzing logs, and practicing real-world<br>security scenarios in legal environments. I’m currently seeking remote<br>international cybersecurity internship opportunities to gain global exposure<br>and practical experience.
+Hi 👋 I’m a final year Computer Science student specializing in Cybersecurity.<br>I’m passionate about network security, ethical hacking, and defensive security.<br>I work with Linux (Kali/Ubuntu), Postfix mail servers, and security tools like<br>Nmap, Wireshark, Burp Suite, and basic Snort.<br><br>I enjoy building hands-on labs, analyzing logs, and practicing real-world<br>security scenarios in legal environments. I’m currently seeking remote<br>international cybersecurity internship opportunities to gain global exposure<br>and practical experience.
 
 
 ## 🌐 Socials:
